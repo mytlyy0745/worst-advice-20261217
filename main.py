@@ -7,8 +7,8 @@ Python standard library only.
 import os
 
 LINE = (
-    "'Work smarter, not harder,' my manager said, so I automated my whole "
-    "job; IT found the script, promoted it, and fired me."
+    "'Work smarter, not harder,' my boss said, so I automated my job; "
+    "IT found the script, promoted it to my desk, and fired me."
 )
 
 
