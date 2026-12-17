@@ -13,8 +13,12 @@ LINE = (
 
 
 def main() -> None:
+    # Gate guard: exactly one line of 1-140 characters, checked before writing.
+    assert 1 <= len(LINE) <= 140, f"entry is {len(LINE)} chars, must be 1-140"
+    assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    # newline="\n" pins LF line endings on every platform (no CRLF surprise).
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(LINE + "\n")
 
 
